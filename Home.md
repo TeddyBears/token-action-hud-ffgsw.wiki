@@ -1,8 +1,8 @@
 # Actions in TAH
 This module add the following actions:
 * Combat tab
- * List of weapons (For all Actors)
- * List of Combat skills (Not for vehicle)
+  * List of weapons (For all Actors)
+  * List of Combat skills (Not for vehicle)
 * Skills tab
  * General, Knowledge and Social skills (For Character, Rival, Nemesis and Minion)
  * Crew role (For vehicle)
