@@ -4,10 +4,10 @@ This module add the following actions:
   * List of weapons (For all Actors)
   * List of Combat skills (Not for vehicle)
 * Skills tab
- * General, Knowledge and Social skills (For Character, Rival, Nemesis and Minion)
- * Crew role (For vehicle)
+  * General, Knowledge and Social skills (For Character, Rival, Nemesis and Minion)
+  * Crew role (For vehicle)
 * Utility tab
- * Strain recovery (Not for vehicle)
+  * Strain recovery (Not for vehicle)
 
 # Action description
 ## Weapons
