@@ -16,6 +16,7 @@ For vehicle weapon check if there is a crew member with the ability to use vehic
 
 ## Skills
 Do a skill test
+Standard categories are : Combat (displays in the Weapons tab), General, Knowledge and Social. Imported skills that don't belongs to one of these categories are displayed in an "Other" category in the skill Tab of TAH
 
 ## Crew role
 Check the skill associated to the crew role and do a skill test. 
