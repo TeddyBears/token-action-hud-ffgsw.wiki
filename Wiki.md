@@ -12,10 +12,12 @@ This module add the following actions:
 # Action description
 ## Weapons
 Do a skill test with the weapon.
+
 For vehicle weapon check if there is a crew member with the ability to use vehicle weapon. If more than one user can choose the crew member to do the skill test.
 
 ## Skills
 Do a skill test
+
 Standard categories are : Combat (displays in the Weapons tab), General, Knowledge and Social. Imported skills that don't belongs to one of these categories are displayed in an "Other" category in the skill Tab of TAH
 
 ## Crew role
