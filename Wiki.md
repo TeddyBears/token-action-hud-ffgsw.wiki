@@ -18,7 +18,7 @@ For vehicle weapon check if there is a crew member with the ability to use vehic
 ## Skills
 Do a skill test
 
-Standard categories are : Combat (displays in the Weapons tab), General, Knowledge and Social. Imported skills that don't belongs to one of these categories are displayed in an "Other" category in the skill Tab of TAH
+Standard categories are : **Combat** (displays in the Weapons tab), **General**, **Knowledge** and **Social**. Imported skills that don't belongs to one of these categories are displayed in an **Other** category in the skill Tab of TAH
 
 ## Crew role
 Check the skill associated to the crew role and do a skill test. 
@@ -31,3 +31,29 @@ If the crew rule use weapon of the vehicle, the skill check depends of the weapo
 Based on [Post-Encounter Strain Recovery](https://github.com/StarWarsFoundryVTT/StarWarsFFG/wiki/Helpful-macros#post-encounter-strain-recovery).
 
 Check if the actor has balance Talent. If yes add force dices to the test
+
+## Status effects
+In module settings you can activate options about status effects
+To activate these options the module [Status Icon Counters](https://foundryvtt.com/packages/statuscounter) is required
+
+### Adds status effects for dices
+Add status effects in the **Apply Status effect** menu. The name of status effects contains (TAH) to find them easily.
+
+If the module [Condition Lab & Triggler](https://foundryvtt.com/packages/condition-lab-triggler) is used, the new status effect are added in this module settings
+
+<img src="https://github.com/user-attachments/assets/7ebdf8cb-6f41-4208-940a-6775ac51e3a5" width="300">
+
+### Allows to add status effects from TAH
+In the utility tab of TAH, you can increase / decrease the new status effect
+
+This option is compatible with the previous one. So you can increase / decrease the same status effect from the TAH or the **Apply status effects** menu
+
+<img src="https://github.com/user-attachments/assets/5460db9d-3c46-45c0-9009-cf33231914b8" width="300">
+
+### Apply status effects for dices roll
+By default status effect are just reminder to add / remove boost or setback dices for example. With this options the status effects apply modifiers to dices rolls.
+
+This works only for the status effects added by this module and path to the icons of them should not be modified. The path is the identifier.
+
+<img src="https://github.com/user-attachments/assets/724b7a4d-fbc3-4560-9f61-399ce8eb74c1" width="300">
+
