@@ -57,7 +57,7 @@ This option is compatible with the previous one. So you can increase / decrease 
 <img src="https://github.com/user-attachments/assets/5460db9d-3c46-45c0-9009-cf33231914b8" width="300">
 
 ### Apply status effects for dices roll
-By default status effect are just reminder to add / remove boost or setback dices for example. With this options the status effects apply modifiers to dices rolls.
+By default, status effects are just reminders to add/remove boost or setback dice, for example. With this option, status effects apply modifiers to dice rolls.
 
 This works only for the status effects added by this module and path to the icons of them should not be modified. The path is the identifier.
 
