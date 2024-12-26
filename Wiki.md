@@ -8,15 +8,21 @@ This module add the following actions:
   * Crew role (For vehicle)
 * Utility tab
   * Strain recovery (Not for vehicle)
+  * Increase / Decrease Status effect for _boost_ <img src="https://github.com/user-attachments/assets/0441b577-6486-460f-b46b-09d9549aafdd" width="15"> dice (module settings)
+  * Increase / Decrease Status effect for _setback_ <img src="https://github.com/user-attachments/assets/705c69fc-f39d-43c5-bb0e-c9e89191d29c" width="15"> dice (module settings)
 
 # Action description
 ## Weapons
-Do a skill test with the weapon.
+Do a skill test with the weapon
+
+The item attachement modifiers and weapon status are used to set the dices roll
 
 For vehicle weapon check if there is a crew member with the ability to use vehicle weapon. If more than one user can choose the crew member to do the skill test.
 
 ## Skills
 Do a skill test
+
+If the remove setback are displayed in the skill list of the actor sheet, they are used in the dices roll from TAH skill action.
 
 Standard categories are : **Combat** (displays in the Weapons tab), **General**, **Knowledge** and **Social**. Imported skills that don't belongs to one of these categories are displayed in an **Other** category in the skill Tab of TAH
 
@@ -30,7 +36,7 @@ If the crew rule use weapon of the vehicle, the skill check depends of the weapo
 ## Strain recevory
 Based on [Post-Encounter Strain Recovery](https://github.com/StarWarsFoundryVTT/StarWarsFFG/wiki/Helpful-macros#post-encounter-strain-recovery).
 
-Check if the actor has balance Talent. If yes add force dices to the test
+Check if the actor has balance Talent. If yes add force dices to the dices roll
 
 ## Status effects
 In module settings you can activate options about status effects
