@@ -51,7 +51,10 @@ Check if the actor has balance Talent. If yes add force dices to the dice pool
 
 ## Status effects
 In module settings you can activate options about status effects
+
 To activate these options the module [Status Icon Counters](https://foundryvtt.com/packages/statuscounter) is required
+
+You can use the module [Condition Lab & Triggler](https://foundryvtt.com/packages/condition-lab-triggler) to change the label and/or the image of status effects
 
 ### Allows to add status effects
 In the utility tab of TAH, there are actions to increase / decrease the new status effect
